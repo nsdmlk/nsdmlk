@@ -58,7 +58,25 @@
 
 <br>
 
-> **Ⅱ. SmallGBM**
+> **Ⅱ. Gardenia**
+> *Uncertainty-aware offline reinforcement learning for tokamak plasma control*
+> 
+> Resolves the smoothness–responsiveness trade-off in magnetic confinement fusion by adapting action regularization to calibrated uncertainty and physical stability limits. Uses Dual-Anchor Conformal Shrinkage to prevent actuator chattering without inducing dangerous phase lag during MHD instabilities.
+> 
+> ```mermaid
+> graph LR
+>   State["Plasma State"] --> Unc["Conformal Uncertainty"]
+>   State --> Phys["Physics Baseline (a_t^phys)"]
+>   Unc --> Shrink["Dual-Anchor Shrinkage"]
+>   Phys --> Shrink
+>   Shrink --> Action["Smooth RL Action"]
+> ```
+> 
+> <a href="https://github.com/nsdmlk/Gardenia"><img src="https://img.shields.io/badge/SOURCE-000000?style=flat-square&logo=github&logoColor=white"></a>
+
+<br>
+
+> **Ⅲ. SmallGBM**
 > *Robust gradient boosting for tabular data (n < 1000)*
 > 
 > Replaces fragile mean-based second-order Taylor approximations with robust median leaf estimation. Built with a native C core (256-bin histograms) for 2-3x faster training.
@@ -73,7 +91,7 @@
 
 <br>
 
-> **Ⅲ. SmallMLP**
+> **Ⅳ. SmallMLP**
 > *Adaptive neural networks with calibrated conformal intervals (n < 500)*
 > 
 > Eliminates manual architecture search by deriving layer width and dropout directly from dataset geometry. Produces prediction intervals with finite-sample coverage guarantees.
@@ -88,7 +106,7 @@
 
 <br>
 
-> **Ⅳ. RL-from-scratch**
+> **Ⅴ. RL-from-scratch**
 > *Value-based reinforcement learning*
 > 
 > Implementing algorithms from first principles to understand the mechanics behind agents, rather than treating them as black boxes.
