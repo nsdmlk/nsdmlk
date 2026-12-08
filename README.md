@@ -81,9 +81,6 @@
 > 
 > Replaces fragile mean-based second-order Taylor approximations with robust median leaf estimation. Built with a native C core (256-bin histograms) for 2-3x faster training.
 > 
-> - `Outperforms XGBoost and LightGBM on 22 small datasets`
-> - `Limits AUC degradation to 3.7x less than XGBoost under 20% label corruption`
-> 
 > <a href="https://github.com/nsdmlk/SmallGBM"><img src="https://img.shields.io/badge/SOURCE-000000?style=flat-square&logo=github&logoColor=white"></a>
 > <a href="https://pypi.org/project/smallgbm/"><img src="https://img.shields.io/badge/PYPI-000000?style=flat-square&logo=pypi&logoColor=white"></a>
 > <a href="https://pepy.tech/projects/smallgbm"><img src="https://static.pepy.tech/personalized-badge/smallgbm?period=total&units=INTERNATIONAL_SYSTEM&left_color=BLACK&right_color=GREY&left_text=downloads" alt="Downloads"></a>
@@ -96,24 +93,10 @@
 > 
 > Eliminates manual architecture search by deriving layer width and dropout directly from dataset geometry. Produces prediction intervals with finite-sample coverage guarantees.
 > 
-> - `Best mean rank among 10 models on 18 datasets (zero-tuning)`
-> - `Produces 19% narrower intervals than split conformal at equal coverage`
-> 
 > <a href="https://github.com/nsdmlk/SmallMLP"><img src="https://img.shields.io/badge/SOURCE-000000?style=flat-square&logo=github&logoColor=white"></a>
 > <a href="https://pypi.org/project/smallmlp/"><img src="https://img.shields.io/badge/PYPI-000000?style=flat-square&logo=pypi&logoColor=white"></a>
 > <a href="https://pepy.tech/projects/smallmlp"><img src="https://static.pepy.tech/personalized-badge/smallmlp?period=total&units=INTERNATIONAL_SYSTEM&left_color=BLACK&right_color=GREY&left_text=downloads" alt="Downloads"></a>
 > <a href="https://github.com/YDX-2147483647/best-of-bits"><img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/YDX-2147483647/best-of-bits/main/config/badge/v1.json" alt="Best of BITs"></a>
-
-<br>
-
-> **Ⅴ. RL-from-scratch**
-> *Value-based reinforcement learning*
-> 
-> Implementing algorithms from first principles to understand the mechanics behind agents, rather than treating them as black boxes.
-> 
-> `DQN` | `Double DQN` | `Dueling DQN`
-> 
-> <a href="https://github.com/nsdmlk/RL-from-scratch"><img src="https://img.shields.io/badge/SOURCE-000000?style=flat-square&logo=github&logoColor=white"></a>
 
 <br>
 
