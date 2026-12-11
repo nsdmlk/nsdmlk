@@ -104,19 +104,6 @@
 
 <br>
 
-<!-- ═══════════════ TECH STACK ═══════════════ -->
-<div align="center">
-  <h3><i>Arsenal</i></h3>
-  <br>
-  <img src="https://skillicons.dev/icons?i=python,pytorch,c,docker,fastapi,git,linux,bash,latex&perline=15" alt="Tech Stack" />
-</div>
-
-<br>
-
----
-
-<br>
-
 <!-- ═══════════════ STATS ═══════════════ -->
 <!-- <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=nsdmlk&show_icons=true&theme=dark&bg_color=000000&border_color=222222&icon_color=ffffff&title_color=ffffff&text_color=aaaaaa&hide_rank=true&hide_title=true" width="400" />
